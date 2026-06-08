@@ -1,0 +1,34 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Gọi API và xử lý JSON cơ bản
+  http: ^1.2.0
+  
+  # Câu 3: Thông báo và Âm thanh
+  flutter_local_notifications: ^17.1.2 
+  audioplayers: ^5.2.1
+  
+  # Câu 4: Bản đồ và Định vị đo đạc
+  google_maps_flutter: ^2.5.3 # Nhúng bản đồ địa lý trực tuyến 
+  geolocator: ^11.0.0 # Giải thuật toán học tọa độ tính khoảng cách
+  
+  # Câu 5: Xuất file báo cáo hệ thống
+  path_provider: ^2.1.2 
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
